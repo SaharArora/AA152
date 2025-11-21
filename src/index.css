@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply m-0 min-h-screen bg-white text-gray-900;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  * {
+    @apply box-border;
+  }
+}
+
+@layer components {
+  .gradient-text {
+    @apply bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent;
+  }
+
+  .button-primary {
+    @apply px-8 py-4 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-full font-semibold text-lg shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105;
+  }
+
+  .control-label {
+    @apply text-sm font-medium text-gray-700 mb-2 block;
+  }
+
+  .notification {
+    @apply fixed top-4 right-4 bg-purple-100 border-l-4 border-purple-600 text-purple-900 px-6 py-4 rounded-md shadow-lg animate-fade-in;
+  }
+}
